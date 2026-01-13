@@ -6,8 +6,43 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		2A55B1952F156493003B5A85 /* Weather.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A55B1942F156493003B5A85 /* Weather.swift */; };
+		2A55B1972F1564C8003B5A85 /* Main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A55B1962F1564C8003B5A85 /* Main.swift */; };
+		2A55B1992F1564EA003B5A85 /* WeatherInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A55B1982F1564EA003B5A85 /* WeatherInfo.swift */; };
+		2A55B19B2F156508003B5A85 /* Wind.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A55B19A2F156508003B5A85 /* Wind.swift */; };
+		2A55B19E2F15654C003B5A85 /* WeatherViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A55B19D2F15654C003B5A85 /* WeatherViewModel.swift */; };
+		2A55B1A02F156574003B5A85 /* WeatherDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A55B19F2F156574003B5A85 /* WeatherDetailViewModel.swift */; };
+		2A55B1A32F1565B6003B5A85 /* WeatherListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A55B1A22F1565B6003B5A85 /* WeatherListViewController.swift */; };
+		2A55B1A52F1565CC003B5A85 /* WeatherDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A55B1A42F1565CC003B5A85 /* WeatherDetailViewController.swift */; };
+		2A55B1A82F15665D003B5A85 /* WeatherTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A55B1A72F15665D003B5A85 /* WeatherTableViewCell.swift */; };
+		2A55B1AB2F156696003B5A85 /* APIManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A55B1AA2F156696003B5A85 /* APIManager.swift */; };
+		2A55B1AD2F1566AE003B5A85 /* NetworkChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A55B1AC2F1566AE003B5A85 /* NetworkChecker.swift */; };
+		2A55B1B02F1566E3003B5A85 /* DataStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A55B1AF2F1566E3003B5A85 /* DataStorage.swift */; };
+		2A55B1B72F15673D003B5A85 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A55B1B62F15673C003B5A85 /* Extensions.swift */; };
+		2A55B1B92F156750003B5A85 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A55B1B82F156750003B5A85 /* Constants.swift */; };
+		2A55B1BD2F163CF3003B5A85 /* Sys.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A55B1BC2F163CF3003B5A85 /* Sys.swift */; };
+		2A55B1C12F16597B003B5A85 /* README.md in Sources */ = {isa = PBXBuildFile; fileRef = 2A55B1C02F16597B003B5A85 /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		2A55B17B2F156290003B5A85 /* WeatherApp1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeatherApp1.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2A55B1942F156493003B5A85 /* Weather.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Weather.swift; sourceTree = "<group>"; };
+		2A55B1962F1564C8003B5A85 /* Main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Main.swift; sourceTree = "<group>"; };
+		2A55B1982F1564EA003B5A85 /* WeatherInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherInfo.swift; sourceTree = "<group>"; };
+		2A55B19A2F156508003B5A85 /* Wind.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Wind.swift; sourceTree = "<group>"; };
+		2A55B19D2F15654C003B5A85 /* WeatherViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherViewModel.swift; sourceTree = "<group>"; };
+		2A55B19F2F156574003B5A85 /* WeatherDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherDetailViewModel.swift; sourceTree = "<group>"; };
+		2A55B1A22F1565B6003B5A85 /* WeatherListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherListViewController.swift; sourceTree = "<group>"; };
+		2A55B1A42F1565CC003B5A85 /* WeatherDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherDetailViewController.swift; sourceTree = "<group>"; };
+		2A55B1A72F15665D003B5A85 /* WeatherTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherTableViewCell.swift; sourceTree = "<group>"; };
+		2A55B1AA2F156696003B5A85 /* APIManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIManager.swift; sourceTree = "<group>"; };
+		2A55B1AC2F1566AE003B5A85 /* NetworkChecker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkChecker.swift; sourceTree = "<group>"; };
+		2A55B1AF2F1566E3003B5A85 /* DataStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStorage.swift; sourceTree = "<group>"; };
+		2A55B1B62F15673C003B5A85 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		2A55B1B82F156750003B5A85 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		2A55B1BC2F163CF3003B5A85 /* Sys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sys.swift; sourceTree = "<group>"; };
+		2A55B1C02F16597B003B5A85 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -45,6 +80,13 @@
 		2A55B1722F156290003B5A85 = {
 			isa = PBXGroup;
 			children = (
+				2A55B1C02F16597B003B5A85 /* README.md */,
+				2A55B1B32F156714003B5A85 /* Utilities */,
+				2A55B1AE2F1566D0003B5A85 /* Persistence */,
+				2A55B1A92F156689003B5A85 /* Networking */,
+				2A55B1A12F1565A7003B5A85 /* Views */,
+				2A55B19C2F15653A003B5A85 /* ViewModels */,
+				2A55B1932F156463003B5A85 /* Models */,
 				2A55B17D2F156290003B5A85 /* WeatherApp1 */,
 				2A55B17C2F156290003B5A85 /* Products */,
 			);
@@ -56,6 +98,71 @@
 				2A55B17B2F156290003B5A85 /* WeatherApp1.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		2A55B1932F156463003B5A85 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2A55B1942F156493003B5A85 /* Weather.swift */,
+				2A55B1962F1564C8003B5A85 /* Main.swift */,
+				2A55B1982F1564EA003B5A85 /* WeatherInfo.swift */,
+				2A55B19A2F156508003B5A85 /* Wind.swift */,
+				2A55B1BC2F163CF3003B5A85 /* Sys.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		2A55B19C2F15653A003B5A85 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				2A55B19D2F15654C003B5A85 /* WeatherViewModel.swift */,
+				2A55B19F2F156574003B5A85 /* WeatherDetailViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		2A55B1A12F1565A7003B5A85 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2A55B1A62F15664A003B5A85 /* Cells */,
+				2A55B1A22F1565B6003B5A85 /* WeatherListViewController.swift */,
+				2A55B1A42F1565CC003B5A85 /* WeatherDetailViewController.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		2A55B1A62F15664A003B5A85 /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				2A55B1A72F15665D003B5A85 /* WeatherTableViewCell.swift */,
+			);
+			path = Cells;
+			sourceTree = "<group>";
+		};
+		2A55B1A92F156689003B5A85 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				2A55B1AA2F156696003B5A85 /* APIManager.swift */,
+				2A55B1AC2F1566AE003B5A85 /* NetworkChecker.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		2A55B1AE2F1566D0003B5A85 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				2A55B1AF2F1566E3003B5A85 /* DataStorage.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		2A55B1B32F156714003B5A85 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				2A55B1B62F15673C003B5A85 /* Extensions.swift */,
+				2A55B1B82F156750003B5A85 /* Constants.swift */,
+			);
+			path = Utilities;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -132,6 +239,22 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2A55B1A82F15665D003B5A85 /* WeatherTableViewCell.swift in Sources */,
+				2A55B1C12F16597B003B5A85 /* README.md in Sources */,
+				2A55B1972F1564C8003B5A85 /* Main.swift in Sources */,
+				2A55B1952F156493003B5A85 /* Weather.swift in Sources */,
+				2A55B19B2F156508003B5A85 /* Wind.swift in Sources */,
+				2A55B1AD2F1566AE003B5A85 /* NetworkChecker.swift in Sources */,
+				2A55B1992F1564EA003B5A85 /* WeatherInfo.swift in Sources */,
+				2A55B1A32F1565B6003B5A85 /* WeatherListViewController.swift in Sources */,
+				2A55B19E2F15654C003B5A85 /* WeatherViewModel.swift in Sources */,
+				2A55B1AB2F156696003B5A85 /* APIManager.swift in Sources */,
+				2A55B1B02F1566E3003B5A85 /* DataStorage.swift in Sources */,
+				2A55B1A52F1565CC003B5A85 /* WeatherDetailViewController.swift in Sources */,
+				2A55B1BD2F163CF3003B5A85 /* Sys.swift in Sources */,
+				2A55B1B72F15673D003B5A85 /* Extensions.swift in Sources */,
+				2A55B1A02F156574003B5A85 /* WeatherDetailViewModel.swift in Sources */,
+				2A55B1B92F156750003B5A85 /* Constants.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

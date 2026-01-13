@@ -1,8 +1,6 @@
-//
-//  Constants.swift
-//  WeatherApp1
-//
-//  Created by Ayham Shaq on 12/01/2026.
-//
-
 import Foundation
+
+enum Constants {
+    static let openWeatherBaseURL = "https://api.openweathermap.org/data/2.5/weather"
+    static let iconBaseURL = "https://openweathermap.org/img/wn/"
+}

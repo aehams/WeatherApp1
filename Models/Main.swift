@@ -1,8 +1,8 @@
-//
-//  Main.swift
-//  WeatherApp1
-//
-//  Created by Ayham Shaq on 12/01/2026.
-//
-
 import Foundation
+
+struct Main: Codable {
+    let temp: Double
+    let temp_min: Double
+    let temp_max: Double
+    let humidity: Int
+}
